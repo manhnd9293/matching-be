@@ -1,0 +1,9 @@
+apps:
+  - name: 'ansa-health-api'
+    script: './dist/src/main.js'
+#    node_args: '-r ts-node/register -r tsconfig-paths/register -r dotenv/config'
+    kill_timeout: 10000
+    instances: 1
+    env:
+      NODE_ENV: dev
+      PORT: 9001

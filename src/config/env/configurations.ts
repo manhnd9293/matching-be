@@ -5,7 +5,7 @@ export default () => ({
   database: {
     type: 'postgres',
     host: process.env.DATABASE_HOST,
-    port: parseInt(process.env.DATABASE_PORT!, 10) || 5432,
+    port: parseInt(process.env.HOST_DB_PORT!, 10) || 5432,
     username: process.env.POSTGRES_USER,
     password: process.env.POSTGRES_PASSWORD,
     database: process.env.POSTGRES_DB,
